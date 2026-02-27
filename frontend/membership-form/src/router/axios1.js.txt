@@ -1,0 +1,39 @@
+// axios.js
+import axios from "axios";
+
+let axiosClient = axios.create({
+  baseURL: process.env.VUE_APP_BASE_URL || "https://localhost:7114",
+  withCredentials: true, // ← THIS IS ESSENTIAL for Windows Auth
+  headers: { 
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+  }, 
+});
+
+// Add request interceptor to handle errors
+axiosClient.interceptors.request.use(
+  (config) => {
+    console.log(`Making request to: ${config.baseURL}${config.url}`);
+    return config;
+  },
+  (error) => {
+    return Promise.reject(error);
+  }
+);
+
+// Add response interceptor to handle auth errors
+axiosClient.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (error.response?.status === 401) {
+      // Authentication required - this is normal for Windows Auth
+      console.log('Authentication required - browser will prompt');
+    } else if (error.code === 'ERR_NETWORK') {
+      console.error('Network error - check if backend is running');
+    }
+    return Promise.reject(error);
+  }
+);
+
+export default axiosClient;
+

@@ -1,0 +1,6 @@
+
+1. migrate to Loyalty DB and use loyalty DB API
+- need to separate consent on promotion sms/email/phone
+
+2. get patient record from 星科 to pre-fill form 
+- may use tcm patient no or mobile phone to search

@@ -1,0 +1,69 @@
+/* for js-alert */
+img[src*="data:image/svg+xml;base64,"] {
+  max-height: 100px !important;
+  height: 80px !important;
+}
+
+.btn-wyt {
+  color: #fff;
+  background-color: #F6821F;
+  border-color: #F6821F;
+}
+
+.btn-wyt:hover {
+  color: #fff;
+  background-color: #ff6016;
+}
+
+.btn-outline-wyt {
+  color: #F6821F;
+  background-color: transparent;
+  border-color: #F6821F;
+}
+
+.btn-outline-wyt:hover {
+  color: #fff;
+  background-color: #ff6016;
+}
+
+.box-shadow {
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.text-wyt {
+  color: rgb(255, 117, 29) !important;
+}
+
+.text-wyt:hover {
+  color: rgb(255, 117, 29) !important;
+}
+
+.form-label {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.remark-small {
+  font-size: 1rem;
+  color: #F6821F;
+}
+
+.container-hint {
+  border: 1px solid red;
+  border-radius: 4px;
+  padding: 1px;
+}
+
+.container-hint-hide {
+  border: 1px solid transparent;
+}
+
+.hint-text {
+  display: block;
+  color: red;
+  font-size: 1rem;
+}
+
+.hint-hide {
+  display: none;
+}

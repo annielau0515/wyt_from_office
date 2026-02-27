@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tLpjIT7vO1Kf6fgTEdoBjil3B+B0o0vm4Q/kZZRGU2Q=",
+  "Source": "NewMemToMysql",
+  "BasePath": "_content/NewMemToMysql",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

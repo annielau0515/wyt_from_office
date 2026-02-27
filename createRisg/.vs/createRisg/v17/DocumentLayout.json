@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jackli\\source\\repos\\WYT_VIP\\src\\E-Form 17.20250228\\createRisg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE64C16D-F96B-49D1-9504-9D7EE167C93C}|WebApplication1\\createRisg.csproj|c:\\users\\jackli\\source\\repos\\wyt_vip\\src\\e-form 17.20250228\\createrisg\\webapplication1\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE64C16D-F96B-49D1-9504-9D7EE167C93C}|WebApplication1\\createRisg.csproj|solutionrelative:webapplication1\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE64C16D-F96B-49D1-9504-9D7EE167C93C}|WebApplication1\\createRisg.csproj|c:\\users\\jackli\\source\\repos\\wyt_vip\\src\\e-form 17.20250228\\createrisg\\webapplication1\\model\\mt_member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE64C16D-F96B-49D1-9504-9D7EE167C93C}|WebApplication1\\createRisg.csproj|solutionrelative:webapplication1\\model\\mt_member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jackli\\AppData\\Local\\SourceServer\\06883eea92f1fd9d727b5c724a72783b385b4297470a6a9fbee9e8a9e28ff27d\\src\\Mvc\\Mvc.Core\\src\\Infrastructure\\ActionMethodExecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 613,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActionMethodExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\jackli\\AppData\\Local\\SourceServer\\06883eea92f1fd9d727b5c724a72783b385b4297470a6a9fbee9e8a9e28ff27d\\src\\Mvc\\Mvc.Core\\src\\Infrastructure\\ActionMethodExecutor.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\SourceServer\\06883eea92f1fd9d727b5c724a72783b385b4297470a6a9fbee9e8a9e28ff27d\\src\\Mvc\\Mvc.Core\\src\\Infrastructure\\ActionMethodExecutor.cs",
+              "ToolTip": "C:\\Users\\jackli\\AppData\\Local\\SourceServer\\06883eea92f1fd9d727b5c724a72783b385b4297470a6a9fbee9e8a9e28ff27d\\src\\Mvc\\Mvc.Core\\src\\Infrastructure\\ActionMethodExecutor.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\SourceServer\\06883eea92f1fd9d727b5c724a72783b385b4297470a6a9fbee9e8a9e28ff27d\\src\\Mvc\\Mvc.Core\\src\\Infrastructure\\ActionMethodExecutor.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAMwLQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T08:02:52.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mt_member.cs",
+              "DocumentMoniker": "C:\\Users\\jackli\\source\\repos\\WYT_VIP\\src\\E-Form 17.20250228\\createRisg\\WebApplication1\\Model\\mt_member.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Model\\mt_member.cs",
+              "ToolTip": "C:\\Users\\jackli\\source\\repos\\WYT_VIP\\src\\E-Form 17.20250228\\createRisg\\WebApplication1\\Model\\mt_member.cs",
+              "RelativeToolTip": "WebApplication1\\Model\\mt_member.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T07:51:30.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\jackli\\source\\repos\\WYT_VIP\\src\\E-Form 17.20250228\\createRisg\\WebApplication1\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\jackli\\source\\repos\\WYT_VIP\\src\\E-Form 17.20250228\\createRisg\\WebApplication1\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\MemberController.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAIwA4AAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T04:33:27.342Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 280,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
